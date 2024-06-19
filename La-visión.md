@@ -8,7 +8,7 @@ En principio, necesitábamos un objeto simple, liviano y pequeño, para usarlo e
 
 Para esto, adquirimos los siguientes componentes:
 + Una placa Raspberry Pi pico W
-+ Una pantalla ...
++ Una pantalla SSD 1306
 + Botones
 + Resistencias
 + Potenciómetros
