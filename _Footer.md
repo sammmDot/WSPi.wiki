@@ -1,1 +1,1 @@
-Lo que queremos lograr con este proyecto es ayudar al usuario que tenga el precio del Bitcoin en su mano, ya que como sabemos el Bitcoin tiene un precio que es voluble y esto facilitaría ver su visualización sin perder tanto tiempo abriendo una aplicación.
+no se como borrarlo
