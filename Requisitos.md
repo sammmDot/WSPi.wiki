@@ -29,9 +29,10 @@ También existe otras alternativas como WebSocket que entrega una respuesta más
 
 + POST: Ejecuta los nuevos recursos.
 + GET: Leer recursos.
++ HEAD:
 + PUT: Actualiza los recursos.
-+ PARCH: Actualización parcial
++ PARCH: Actualización parcial.
 + DELET: Elimina un recurso del cliente.
 
-Recordar: para asegurarse que no hay ningún error existe el STA COde
+Recordar: para asegurarse que no hay ningún error existe el STATUS CODE si es 200 o 201 es una buena señal y si no es ninguno de esos busca en internet cual es el error
 
