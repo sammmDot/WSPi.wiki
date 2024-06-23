@@ -16,6 +16,7 @@ Para esto, adquirimos los siguientes componentes:
 La idea inicial, y la base del proyecto, era un dispositivo para invertir en la bolsa que pudieras cargar en tu bolsillo, para ahorrar tiempo importante a la hora de utilizar tu dinero en el mercado de las monedas virtuales.
 
 ## Inspiraciones e Ideas
-+ 
-+ 
-+ 
++ [Investopedia, sitio para conocer acerca de inversiones](https://www.investopedia.com/)
++ [CNBC, página relacionada a finanzas](https://www.cnbc.com/world/?region=world)
++ [Investing with Rose, para crypto-monedas e inversiones](https://www.youtube.com/watch?v=tDXE99uyg4s&list=PLDi3MjT_eu4_MVUt1dj3xwDFvrnJyl3dg&ab_channel=RoseHan)
++ [Unbox Therapy, canal sobre gadgets de bolsillo](https://www.youtube.com/@unboxtherapy/videos)
