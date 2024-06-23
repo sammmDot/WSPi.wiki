@@ -40,3 +40,5 @@ Recordar: para asegurarse que no hay ningún error existe el STATUS CODE si es 2
 Para comenzar tenemos que seleccionar de que pagina web queremos extraer los datos del bitcoin, puede ser tanto Binance o Buda, pero en este caso nos conviene más la segunda, por el simple hecho que es una plataforma Chilena con información del bitcoin en CLP y explicada en nuestro idioma.
 
 Luego tenemos que buscar una URL en la documentación y así buscar la información exacta que necesitamos, como en nuestro caso que queremos el precio en tiempo real del bitcoin atreves de: https://www.buda.com/api/v2/markets/btc-clp/ticker
+
+documentación de buda: https://api.buda.com/#la-api-de-buda-com
