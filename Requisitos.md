@@ -27,11 +27,11 @@ También existe otras alternativas como WebSocket que entrega una respuesta más
 
 **Verbos esenciales para el manejo de HPPT:** 
 
-+POST: Ejecuta los nuevos recursos.
-+GET: Leer recursos.
-+PUT: Actualiza los recursos.
-+PARCH: Actualización parcial
-+DELET: Elimina un recurso del cliente.
++ POST: Ejecuta los nuevos recursos.
++ GET: Leer recursos.
++ PUT: Actualiza los recursos.
++ PARCH: Actualización parcial
++ DELET: Elimina un recurso del cliente.
 
 Recordar: para asegurarse que no hay ningún error existe el STA COde
 
