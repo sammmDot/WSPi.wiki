@@ -9,7 +9,7 @@ Con este proyecto buscamos la comodidad del usuario para que tenga el precio del
 
 Aquí se encuentra el proceso de investigación y aprendizaje, ya que como estudiantes de primer año, no tenemos entendido realmente como funcionan las inversiones, tampoco sabemos escribir códigos como profesionales, y mucho menos como trabajar con una APi.
 
-Por esta razón los primeros pasos se centraron mucho mas en el aprendizaje y resolución de problemas, tales como la comunicación como grupo y otros.
+Por esta razón los primeros pasos se centraron mucho mas en el aprendizaje y resolución de problemas, tales como la comunicación grupal y otros.
 
 
 ### Experimentación
