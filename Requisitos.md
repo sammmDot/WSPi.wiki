@@ -19,7 +19,7 @@ Las API (Interfaz de Programación de Aplicaciones)  han modernizado la forma de
 
 De esta manera se empezó a crear un ambiente mas colaborativo entre los desarrolladores, ya que al unir información de múltiples fuentes se pueden crear aplicaciones más ricas y completas centrándose más en nuevas soluciones y servicios que satisfagan las necesidades cambiantes de los usuarios.
 
-**Recomendación**
+**Recomendación:**
 
 En esta ocasión utilizamos API REST, la cual abre una conexión temporal y sin estado(**son programas aislados o independientes**) cliente-servidor, donde el cliente realiza solicitudes a través de HTTP. Una cosa que tenemos que tener claro es que la conexión no almacena la información del cliente entre las solicitudes de GET y que cada una de ellas es independiente y está desconectada del resto, es como decir que no hay un historial de búsqueda.
 
@@ -29,7 +29,6 @@ También existe otras alternativas como WebSocket que entrega una respuesta más
 
 + POST: Ejecuta los nuevos recursos.
 + GET: Leer recursos.
-+ HEAD:
 + PUT: Actualiza los recursos.
 + PARCH: Actualización parcial.
 + DELET: Elimina un recurso del cliente.
@@ -38,7 +37,6 @@ Recordar: para asegurarse que no hay ningún error existe el STATUS CODE si es 2
 
 **¿Cómo extraer datos con API REST?**
 
-Para comenzar tenemos que seleccionar de que pagina web queremos extraer los datos del bitcoin, puede ser tanto Binance o Buda, pero en este caso nos conviene más la segunda, por el simple hecho que es una plataforma Chilena con información del bitcoin en clp y explicada en nuestro idioma.
+Para comenzar tenemos que seleccionar de que pagina web queremos extraer los datos del bitcoin, puede ser tanto Binance o Buda, pero en este caso nos conviene más la segunda, por el simple hecho que es una plataforma Chilena con información del bitcoin en CLP y explicada en nuestro idioma.
 
-Luego tenemos que buscar una URL en la documentación y así buscar la información exacta que necesitamos, aquí el 
-[Código](https://www.buda.com/api/v2/markets/btc-clp/ticker)
+Luego tenemos que buscar una URL en la documentación y así buscar la información exacta que necesitamos, como en nuestro caso que queremos el precio en tiempo real del bitcoin atreves de: https://www.buda.com/api/v2/markets/btc-clp/ticker
