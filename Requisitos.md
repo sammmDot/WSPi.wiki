@@ -15,3 +15,8 @@ Con esto, tendríamos lista una base para iniciar el trabajo real, sin embargo t
 
 ## La API
 
+Las API (Interfaz de Programación de Aplicaciones)  han modernizado la forma de desarrollar software. A través de ellas, los desarrolladores pueden integrar diversas funcionalidades y servicios de una manera eficiente y efectiva, lo que facilita la creación de aplicaciones complejas sin necesidad de construir cada componente desde cero, dando la confianza que la información que entrega se ha probado anteriormente. 
+
+De esta manera se empezó a crear un ambiente mas colaborativo entre los desarrolladores, ya que al unir información de múltiples fuentes se pueden crear aplicaciones más ricas y completas centrándose más en nuevas soluciones y servicios que satisfagan las necesidades cambiantes de los usuarios
+
+
