@@ -22,7 +22,7 @@ De esta manera se empezó a crear un ambiente mas colaborativo entre los desarro
 
 En esta ocasión utilizamos API REST, la cual abre una conexión temporal y sin estado(**son programas aislados o independientes**) cliente-servidor, donde el cliente realiza solicitudes a través de HTTP. Una cosa que tenemos que tener claro es que la conexión no almacena la información del cliente entre las solicitudes de GET y que cada una de ellas es independiente y está desconectada del resto, es como decir que no hay un historial de búsqueda.
 
-# Verbos esenciales para el manejo de HPPT: 
+** Verbos esenciales para el manejo de HPPT: ** 
 
 También existe otras alternativas como WebSocket que entrega una respuesta más rápida, ya que abre una conexión constante, sin que volver hace una petición, pero en este caso no la utilizamos, puesto que estamos trabajando en micropython no teniendo una biblioteca para que este fuese cliente.
 
