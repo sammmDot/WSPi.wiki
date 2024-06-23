@@ -19,11 +19,19 @@ Las API (Interfaz de Programación de Aplicaciones)  han modernizado la forma de
 
 De esta manera se empezó a crear un ambiente mas colaborativo entre los desarrolladores, ya que al unir información de múltiples fuentes se pueden crear aplicaciones más ricas y completas centrándose más en nuevas soluciones y servicios que satisfagan las necesidades cambiantes de los usuarios.
 
+**Recomendación**
 
 En esta ocasión utilizamos API REST, la cual abre una conexión temporal y sin estado(**son programas aislados o independientes**) cliente-servidor, donde el cliente realiza solicitudes a través de HTTP. Una cosa que tenemos que tener claro es que la conexión no almacena la información del cliente entre las solicitudes de GET y que cada una de ellas es independiente y está desconectada del resto, es como decir que no hay un historial de búsqueda.
 
-**Verbos esenciales para el manejo de HPPT:** 
-
 También existe otras alternativas como WebSocket que entrega una respuesta más rápida, ya que abre una conexión constante, sin que volver hace una petición, pero en este caso no la utilizamos, puesto que estamos trabajando en micropython no teniendo una biblioteca para que este fuese cliente.
 
+**Verbos esenciales para el manejo de HPPT:** 
+
++POST: Ejecuta los nuevos recursos.
++GET: Leer recursos.
++PUT: Actualiza los recursos.
++PARCH: Actualización parcial
++DELET: Elimina un recurso del cliente.
+
+Recordar: para asegurarse que no hay ningún error existe el STA COde
 
