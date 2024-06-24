@@ -19,4 +19,4 @@ Los _integrantes_ somos:
    - Ayudante del Team Software
 
 
-`rgb(0, 0, 0)`  `rgb(9, 105, 218)`
+Buscamos entre tantas ideas, como algunas en base al ocio y otras en base a la tecnología del día a día, que al final nos inspiramos en los artefactos portátiles tales como los conocidos SmartWatch. Lo único que nos faltaba era la `Esencia` y ahí llegó la idea de Wall Street, con inversiones, esta vez dirigidos a las monedas virtuales, de ahí nació el nombre de WSPi, de Wall Street RaspBerry Pi pico W (Pi para abreviar).
