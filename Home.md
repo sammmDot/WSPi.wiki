@@ -19,4 +19,4 @@ Los _integrantes_ somos:
    - Ayudante del Team Software
 
 
-
+`rgb(0, 0, 0)`  `rgb(9, 105, 218)`
